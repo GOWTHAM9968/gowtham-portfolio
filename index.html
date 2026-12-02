@@ -1318,6 +1318,9 @@
     transition: width 1.5s ease;
     width: 0;
   }
+/* Recruiter-focused refresh */
+:root{--bg:#07111f;--bg2:#0b1728;--bg3:#112238;--green:#5eead4;--green-dim:#42cbbb;--green-glow:rgba(94,234,212,.08);--green-glow-strong:rgba(94,234,212,.18);--text:#e8f2ff;--text-dim:#b6c6d8;--text-muted:#91a6bd;--glass:rgba(19,37,58,.65);--glass-border:rgba(148,185,209,.18);--glass-border-hover:rgba(94,234,212,.45)}
+#matrix-canvas{display:none}body::after{display:none}html{scroll-padding-top:90px}.hero-name,.section-title,.project-title,.exp-title{font-family:var(--sans);letter-spacing:-.025em;text-shadow:none}.hero-name .highlight,.nav-logo,.stat-num,.photo-name{text-shadow:none}.hero-name{font-size:clamp(2.8rem,6vw,4.8rem)}.glass{backdrop-filter:none}.glass:hover{transform:translateY(-2px)}.project-card{display:flex;flex-direction:column;align-items:flex-start}.project-card .project-tech{margin-top:auto}.project-link{display:inline-block;color:var(--green);border:1px solid var(--glass-border);border-radius:6px;padding:9px 13px;text-decoration:none;margin:5px 0;font-size:.85rem}.project-link:hover{border-color:var(--green)}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.projects-grid,.certs-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.reveal{opacity:1!important;transform:none!important}.photo-card{aspect-ratio:auto;min-height:390px}.photo-card::before{animation:none}.status-dot::before{animation:none}.project-desc{font-size:.95rem}.exp-dur{color:var(--text-dim)}@media(max-width:600px){section,#hero{padding-left:20px;padding-right:20px}.photo-card{min-height:350px}.hero-grid{gap:24px}.exp-timeline{padding-left:18px}.exp-item::before{left:-24px}.hero-btns a{max-width:100%}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -1346,7 +1349,7 @@
 <section id="hero" style="padding-top:100px">
   <div class="hero-grid">
     <div>
-      <div class="hero-tag">SECURITY PORTFOLIO v2.6.0</div>
+      <div class="hero-tag">CYBERSECURITY / SOFTWARE PORTFOLIO</div>
       <h1 class="hero-name glitch" data-text="Vaddi Gowtham">
         <span class="highlight">Vaddi</span> Gowtham
       </h1>
@@ -1358,7 +1361,7 @@
       </p>
       <div class="hero-btns">
         <a href="#projects" class="btn-primary">View Projects</a>
-        <a href="#contact" class="btn-secondary">Download Resume</a>
+        <a href="#contact" class="btn-secondary">Request Resume</a>
         <a href="#contact" class="btn-outline">Contact Me</a>
       </div>
     </div>
@@ -1396,7 +1399,7 @@
     <div class="about-text">
       <p>I am an aspiring cybersecurity professional focused on <strong>ethical hacking</strong>, penetration testing, network security, cyber defense, and security automation.</p>
       <p>I actively build cybersecurity projects using <strong>Python</strong> and continuously improve my skills through internships, certifications, practical labs, and real-world security tools.</p>
-      <p>Currently pursuing a <strong>Certified Ethical Hacker (CEH)</strong> certification while working on AI-powered security tools designed to tackle modern threat landscapes.</p>
+      <p>Interested in further ethical hacking training and building practical AI-powered security tools.</p>
 
       <div class="terminal" style="margin-top:24px">
         <div class="terminal-header">
@@ -1416,35 +1419,13 @@
     </div>
     <div>
       <div class="about-stats">
-        <div class="stat-card glass"><span class="stat-num">10+</span><span class="stat-label">CERTIFICATIONS</span></div>
-        <div class="stat-card glass"><span class="stat-num">3+</span><span class="stat-label">PROJECTS BUILT</span></div>
-        <div class="stat-card glass"><span class="stat-num">2</span><span class="stat-label">INTERNSHIPS</span></div>
-        <div class="stat-card glass"><span class="stat-num">CEH</span><span class="stat-label">IN PROGRESS</span></div>
+        <div class="stat-card glass"><span class="stat-num">2027</span><span class="stat-label">GRADUATION YEAR</span></div>
+        <div class="stat-card glass"><span class="stat-num">8</span><span class="stat-label">FEATURED PROJECTS</span></div>
+        <div class="stat-card glass"><span class="stat-num">2</span><span class="stat-label">COMPLETED INTERNSHIPS</span></div>
+        <div class="stat-card glass"><span class="stat-num">CEH</span><span class="stat-label">LEARNING GOAL</span></div>
       </div>
 
-      <div style="margin-top:24px;padding:24px" class="glass">
-        <div style="font-family:var(--mono);font-size:0.72rem;color:var(--green);letter-spacing:2px;margin-bottom:16px">SKILL PROFICIENCY</div>
-        <div class="progress-row">
-          <div class="progress-label"><span>Ethical Hacking</span><span>85%</span></div>
-          <div class="progress-track"><div class="progress-fill" data-width="85"></div></div>
-        </div>
-        <div class="progress-row">
-          <div class="progress-label"><span>Python Security</span><span>80%</span></div>
-          <div class="progress-track"><div class="progress-fill" data-width="80"></div></div>
-        </div>
-        <div class="progress-row">
-          <div class="progress-label"><span>Network Security</span><span>75%</span></div>
-          <div class="progress-track"><div class="progress-fill" data-width="75"></div></div>
-        </div>
-        <div class="progress-row">
-          <div class="progress-label"><span>Vulnerability Assessment</span><span>78%</span></div>
-          <div class="progress-track"><div class="progress-fill" data-width="78"></div></div>
-        </div>
-        <div class="progress-row">
-          <div class="progress-label"><span>Web Security</span><span>70%</span></div>
-          <div class="progress-track"><div class="progress-fill" data-width="70"></div></div>
-        </div>
-      </div>
+      <div style="margin-top:24px;padding:24px" class="glass"><div class="skill-cat-title">Core interests</div><span class="skill-tag">SOC analysis</span><span class="skill-tag">Vulnerability assessment</span><span class="skill-tag">Network security</span><span class="skill-tag">Python development</span><span class="skill-tag">Web security</span></div>
     </div>
   </div>
 </section>
@@ -1589,172 +1570,21 @@
 <div class="divider"></div>
 
 <!-- INTERNSHIP -->
-<section id="experience" class="reveal">
-  <div class="section-tag">experience.log</div>
-  <h2 class="section-title">Internship <span class="accent">Experience</span></h2>
-  <div class="exp-timeline">
-
-    <div class="exp-item glass">
-      <div class="exp-title">Defense Hacker Intern</div>
-      <div class="exp-org">Codec Technologies Pvt. Ltd.</div>
-      <div class="exp-dur">3 Months · Full-time</div>
-      <div class="exp-tags">
-        <span class="exp-tag">Threat Analysis</span>
-        <span class="exp-tag">Security Research</span>
-        <span class="exp-tag">Ethical Hacking Concepts</span>
-        <span class="exp-tag">Security Assessment</span>
-      </div>
-    </div>
-
-    <div class="exp-item glass">
-      <div class="exp-title">Cyber Security Intern</div>
-      <div class="exp-org">Codec Technologies Pvt. Ltd.</div>
-      <div class="exp-dur">3 Months · Full-time</div>
-      <div class="exp-tags">
-        <span class="exp-tag">Vulnerability Assessment</span>
-        <span class="exp-tag">Security Monitoring</span>
-        <span class="exp-tag">Network Security</span>
-        <span class="exp-tag">Incident Response</span>
-      </div>
-    </div>
-
-    <div class="exp-item glass">
-      <div class="exp-title">Cyber Security Intern</div>
-      <div class="exp-org">ExcelR Edtech Pvt. Ltd. · APSCHE / AICTE Approved</div>
-      <div class="exp-dur">May 2025 – July 2025</div>
-      <div class="exp-tags">
-        <span class="exp-tag">Cert: EXCELR-W-2002620</span>
-        <span class="exp-tag">APSCHE Approved</span>
-        <span class="exp-tag">AICTE Certified</span>
-      </div>
-    </div>
-
-  </div>
-</section>
+<section id="experience"><div class="section-tag">professional experience</div><h2 class="section-title">Internship <span class="accent">Experience</span></h2><div class="exp-timeline"><article class="exp-item glass"><h3 class="exp-title">Cyber Security Internship</h3><div class="exp-org">Corizo</div><div class="exp-dur">5 Dec 2026 – 5 Mar 2027 · Scheduled</div><p class="project-desc">Upcoming internship; not yet started.</p></article>
+<article class="exp-item glass"><h3 class="exp-title">Defense Hacker Intern</h3><div class="exp-org">Codec Technologies Pvt. Ltd.</div><div class="exp-dur">13 Mar 2026 – 8 Jun 2026 · Completed</div><p class="project-desc">Simulated-network vulnerability assessment, traffic analysis and security documentation.</p></article>
+<article class="exp-item glass"><h3 class="exp-title">Cyber Security Intern</h3><div class="exp-org">ExcelR EdTech Pvt. Ltd.</div><div class="exp-dur">May 2025 – Jul 2025 · Completed</div><p class="project-desc">Web and network vulnerability assessment and remediation documentation.</p></article></div></section>
 
 <div class="divider"></div>
 
 <!-- PROJECTS -->
-<section id="projects" class="reveal section-bg">
-  <div class="section-tag">projects.py</div>
-  <h2 class="section-title">Built & <span class="accent">Upcoming</span></h2>
-
-  <div style="font-family:var(--mono);font-size:0.72rem;color:var(--green);letter-spacing:3px;margin-bottom:20px">// COMPLETED PROJECTS</div>
-  <div class="projects-grid">
-
-    <div class="project-card glass" data-num="01">
-      <div class="project-status"><span class="dot"></span>COMPLETED</div>
-      <div class="project-title">Port Scanner</div>
-      <div class="project-desc">Python-based network port scanner capable of identifying open ports and running services across target systems.</div>
-      <div class="project-tech">
-        <span class="tech-tag">Python</span>
-        <span class="tech-tag">Socket Programming</span>
-      </div>
-      <a href="https://github.com/GOWTHAM9968" target="_blank" style="font-family:var(--mono);font-size:0.75rem;color:var(--green);text-decoration:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--glass-border);padding:6px 14px;border-radius:4px;transition:all 0.2s" onmouseover="this.style.borderColor='var(--green)'" onmouseout="this.style.borderColor='var(--glass-border)'">→ View on GitHub</a>
-    </div>
-
-    <div class="project-card glass" data-num="02">
-      <div class="project-status"><span class="dot"></span>COMPLETED</div>
-      <div class="project-title">Password Strength Checker</div>
-      <div class="project-desc">Tool that analyzes password security strength and provides actionable recommendations to improve password hygiene.</div>
-      <div class="project-tech">
-        <span class="tech-tag">Python</span>
-        <span class="tech-tag">Security Analysis</span>
-      </div>
-      <a href="https://github.com/GOWTHAM9968" target="_blank" style="font-family:var(--mono);font-size:0.75rem;color:var(--green);text-decoration:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--glass-border);padding:6px 14px;border-radius:4px;transition:all 0.2s" onmouseover="this.style.borderColor='var(--green)'" onmouseout="this.style.borderColor='var(--glass-border)'">→ View on GitHub</a>
-    </div>
-
-    <div class="project-card glass" data-num="03">
-      <div class="project-status"><span class="dot"></span>COMPLETED</div>
-      <div class="project-title">Cybersecurity Portfolio Website</div>
-      <div class="project-desc">Professional cybersecurity portfolio with matrix animations, glassmorphism UI, and hacker-themed dark interface.</div>
-      <div class="project-tech">
-        <span class="tech-tag">HTML</span>
-        <span class="tech-tag">CSS</span>
-        <span class="tech-tag">JavaScript</span>
-      </div>
-      <a href="#" style="font-family:var(--mono);font-size:0.75rem;color:var(--green);text-decoration:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--glass-border);padding:6px 14px;border-radius:4px;transition:all 0.2s" onmouseover="this.style.borderColor='var(--green)'" onmouseout="this.style.borderColor='var(--glass-border)'">→ You're here!</a>
-    </div>
-
-  </div>
-
-  <div style="font-family:var(--mono);font-size:0.72rem;color:var(--accent);letter-spacing:3px;margin-bottom:20px;margin-top:16px">// UPCOMING ADVANCED PROJECTS</div>
-  <div class="projects-grid">
-
-    <div class="project-card glass" data-num="04">
-      <div class="upcoming-badge">⚡ UPCOMING</div>
-      <div class="project-status upcoming"><span class="dot"></span>IN DEVELOPMENT</div>
-      <div class="project-title">AI-Powered Fraudulent APK Analyzer</div>
-      <div class="project-desc">ML-powered static analysis tool for detecting malware in Android APKs using AI threat detection and risk scoring.</div>
-      <div class="project-tech">
-        <span class="tech-tag blue">Python</span>
-        <span class="tech-tag blue">AI/ML</span>
-        <span class="tech-tag blue">Android</span>
-      </div>
-      <ul class="project-features">
-        <li>APK Upload & Static Analysis</li>
-        <li>Malware Detection Engine</li>
-        <li>AI Threat Detection</li>
-        <li>AI Risk Report Generation</li>
-        <li>Permission Analyzer</li>
-      </ul>
-    </div>
-
-    <div class="project-card glass" data-num="05">
-      <div class="upcoming-badge">⚡ UPCOMING</div>
-      <div class="project-status upcoming"><span class="dot"></span>IN DEVELOPMENT</div>
-      <div class="project-title">Vulnerability Scanner Platform</div>
-      <div class="project-desc">Comprehensive network vulnerability scanner with service detection, risk scoring, and automated PDF security reports.</div>
-      <div class="project-tech">
-        <span class="tech-tag blue">Python</span>
-        <span class="tech-tag blue">Nmap</span>
-        <span class="tech-tag blue">ReportLab</span>
-      </div>
-      <ul class="project-features">
-        <li>Port Scanning & Service Detection</li>
-        <li>Risk Scoring Engine</li>
-        <li>Vulnerability Detection</li>
-        <li>PDF Security Reports</li>
-      </ul>
-    </div>
-
-    <div class="project-card glass" data-num="06">
-      <div class="upcoming-badge">⚡ UPCOMING</div>
-      <div class="project-status upcoming"><span class="dot"></span>IN DEVELOPMENT</div>
-      <div class="project-title">Phishing Detection System</div>
-      <div class="project-desc">AI-powered URL and email analysis system to detect phishing attempts with real-time threat intelligence.</div>
-      <div class="project-tech">
-        <span class="tech-tag blue">Python</span>
-        <span class="tech-tag blue">AI/ML</span>
-        <span class="tech-tag blue">NLP</span>
-      </div>
-      <ul class="project-features">
-        <li>URL & Email Analysis</li>
-        <li>AI Detection Engine</li>
-        <li>Threat Intelligence Reports</li>
-      </ul>
-    </div>
-
-    <div class="project-card glass" data-num="07">
-      <div class="upcoming-badge">⚡ UPCOMING</div>
-      <div class="project-status upcoming"><span class="dot"></span>IN DEVELOPMENT</div>
-      <div class="project-title">AI Security Operations Center Assistant</div>
-      <div class="project-desc">AI-powered SOC assistant that automates log analysis, threat detection, and incident reporting with an interactive chat interface.</div>
-      <div class="project-tech">
-        <span class="tech-tag blue">Python</span>
-        <span class="tech-tag blue">AI/LLM</span>
-        <span class="tech-tag blue">SIEM</span>
-      </div>
-      <ul class="project-features">
-        <li>Automated Log Analysis</li>
-        <li>Threat Detection & Alerting</li>
-        <li>AI Chat Assistant</li>
-        <li>Incident Report Generation</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
+<section id="projects" class="section-bg"><div class="section-tag">selected work / 01</div><h2 class="section-title">Featured <span class="accent">Projects</span></h2><p class="project-desc">Security, AI and software projects. Features and development status are based on repository documentation; prototypes are not production security products.</p><div class="projects-grid"><article class="project-card glass" data-num="01"><div class="project-status"><span class="dot"></span>Documented prototype</div><h3 class="project-title">CyberShield</h3><p class="project-desc">Incident management dashboard with incident tracking, authentication, risk assessment and PDF reporting.</p><div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">SQLite</span><span class="tech-tag">Chart.js</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/CyberShield" target="_blank" rel="noopener noreferrer">Source code ↗</a></article>
+<article class="project-card glass" data-num="02"><div class="project-status"><span class="dot"></span>Web application</div><h3 class="project-title">Nexus AI</h3><p class="project-desc">AI assistant web application with a separately hosted Vercel demo.</p><div class="project-tech"><span class="tech-tag">AI</span><span class="tech-tag">Web application</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/Nexus-AI" target="_blank" rel="noopener noreferrer">Source code ↗</a> <a class="project-link" href="https://nexus-ai-seven-lyart.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></article>
+<article class="project-card glass" data-num="03"><div class="project-status"><span class="dot"></span>In development</div><h3 class="project-title">CyberForge AI</h3><p class="project-desc">Cybersecurity workflow platform. Initial Flask setup, login page and dashboard; advanced automation is planned.</p><div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">SQLite</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/CyberForgeAI" target="_blank" rel="noopener noreferrer">Source code ↗</a></article>
+<article class="project-card glass" data-num="04"><div class="project-status"><span class="dot"></span>Development preview</div><h3 class="project-title">AyyoOS</h3><p class="project-desc">Ubuntu-based Python desktop experience with a custom launcher, file interface and humorous system messages. Not a standalone OS.</p><div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Tkinter</span><span class="tech-tag">Ubuntu</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/AyyoOS" target="_blank" rel="noopener noreferrer">Source code ↗</a></article>
+<article class="project-card glass" data-num="05"><div class="project-status"><span class="dot"></span>Documented prototype</div><h3 class="project-title">CipherAI V2</h3><p class="project-desc">Educational cipher analysis dashboard with hash-format identification, entropy analysis and reporting.</p><div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">Scikit-learn</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/CipherAI-V2" target="_blank" rel="noopener noreferrer">Source code ↗</a></article>
+<article class="project-card glass" data-num="06"><div class="project-status"><span class="dot"></span>Educational tool</div><h3 class="project-title">Port Scanner</h3><p class="project-desc">Python socket-programming project for authorized network testing and open-port reporting.</p><div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Sockets</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/PortScanner" target="_blank" rel="noopener noreferrer">Source code ↗</a></article>
+<article class="project-card glass" data-num="07"><div class="project-status"><span class="dot"></span>Documented prototype</div><h3 class="project-title">Smart Attendance</h3><p class="project-desc">Attendance management concept with computer vision, role-based dashboards and analytics.</p><div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">OpenCV</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/smart-attendance" target="_blank" rel="noopener noreferrer">Source code ↗</a></article>
+<article class="project-card glass" data-num="08"><div class="project-status"><span class="dot"></span>Documented prototype</div><h3 class="project-title">Eco Shop</h3><p class="project-desc">Shop management system covering inventory, billing and sales reporting.</p><div class="project-tech"><span class="tech-tag">Node.js</span><span class="tech-tag">Express</span><span class="tech-tag">MySQL</span></div><a class="project-link" href="https://github.com/GOWTHAM9968/eco-shop-backend" target="_blank" rel="noopener noreferrer">Source code ↗</a></article></div></section>
 
 <div class="divider"></div>
 
@@ -1763,8 +1593,8 @@
   <div class="section-tag">achievements.log</div>
   <h2 class="section-title">Key <span class="accent">Achievements</span></h2>
   <div class="achievements-list">
-    <div class="ach-item glass">APSCHE Cyber Security Internship Completed</div>
-    <div class="ach-item glass">AICTE Approved Internship Completed</div>
+    
+    
     <div class="ach-item glass">Defense Hacker Internship Completed</div>
     <div class="ach-item glass">Cyber Security Internship Completed</div>
     <div class="ach-item glass">Cyber Ethics Certification — 100% Score 🏆</div>
@@ -1773,57 +1603,14 @@
     <div class="ach-item glass">Password Security Certification — 80%</div>
     <div class="ach-item glass">Active GitHub Contributor</div>
     <div class="ach-item glass">Python Security Tool Developer</div>
-    <div class="ach-item glass">CEH Certification In Progress</div>
+    
   </div>
 </section>
 
 <div class="divider"></div>
 
 <!-- GITHUB -->
-<section id="github" class="reveal section-bg">
-  <div class="section-tag">github.api</div>
-  <h2 class="section-title">GitHub <span class="accent">Profile</span></h2>
-
-  <div class="github-card glass">
-    <div class="github-avatar">👨‍💻</div>
-    <div class="github-name">GOWTHAM9968</div>
-    <div class="github-handle">github.com/GOWTHAM9968</div>
-    <div class="github-stats">
-      <div class="gh-stat"><span class="gh-stat-num">3+</span><span class="gh-stat-label">REPOS</span></div>
-      <div class="gh-stat"><span class="gh-stat-num">Active</span><span class="gh-stat-label">STATUS</span></div>
-      <div class="gh-stat"><span class="gh-stat-num">Python</span><span class="gh-stat-label">TOP LANG</span></div>
-      <div class="gh-stat"><span class="gh-stat-num">Security</span><span class="gh-stat-label">FOCUS AREA</span></div>
-    </div>
-    <a href="https://github.com/GOWTHAM9968" target="_blank" class="btn-primary" style="display:inline-flex;align-items:center;gap:8px">⚡ View GitHub Profile</a>
-  </div>
-
-  <div class="github-repos">
-    <div class="repo-card glass">
-      <div class="repo-name">port-scanner</div>
-      <div class="repo-desc">Python-based network port scanner for identifying open ports and services.</div>
-      <div class="repo-meta">
-        <span class="repo-lang"><span class="lang-dot"></span> Python</span>
-        <span>⭐ Security</span>
-      </div>
-    </div>
-    <div class="repo-card glass">
-      <div class="repo-name">password-checker</div>
-      <div class="repo-desc">Password strength analyzer with security recommendations.</div>
-      <div class="repo-meta">
-        <span class="repo-lang"><span class="lang-dot"></span> Python</span>
-        <span>⭐ Tool</span>
-      </div>
-    </div>
-    <div class="repo-card glass">
-      <div class="repo-name">security-portfolio</div>
-      <div class="repo-desc">Cybersecurity portfolio website with hacker-themed UI.</div>
-      <div class="repo-meta">
-        <span class="repo-lang"><span class="lang-dot" style="background:#e34c26"></span> HTML/CSS</span>
-        <span>⭐ Web</span>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="github" class="section-bg"><div class="section-tag">open source</div><h2 class="section-title">GitHub <span class="accent">Profile</span></h2><div class="github-card glass"><div class="github-name">GOWTHAM9968</div><p class="project-desc">Explore public repositories, development progress and source code.</p><a href="https://github.com/GOWTHAM9968" target="_blank" rel="noopener noreferrer" class="btn-primary">View GitHub Profile ↗</a></div></section>
 
 <div class="divider"></div>
 
@@ -1839,7 +1626,7 @@
       <div class="li-bio">
         Aspiring cybersecurity professional with hands-on internship experience, multiple MeitY certifications, and active project development in Python security tools and AI-powered security solutions.
       </div>
-      <a href="https://www.linkedin.com/in/mr-gowtham-573628372/" target="_blank" class="btn-linkedin">
+      <a href="https://www.linkedin.com/in/mr-gowtham-573628372/" target="_blank" rel="noopener noreferrer" class="btn-linkedin">
         <span>in</span> Connect on LinkedIn
       </a>
     </div>
@@ -1849,85 +1636,14 @@
 <div class="divider"></div>
 
 <!-- CONTACT -->
-<section id="contact" class="reveal section-bg">
-  <div class="section-tag">contact.sh</div>
-  <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
-  <div class="contact-grid">
-
-    <div class="contact-form-wrap glass">
-      <div style="font-family:var(--mono);font-size:0.72rem;color:var(--green);letter-spacing:2px;margin-bottom:24px">// SEND MESSAGE</div>
-      <div class="form-group">
-        <label class="form-label">NAME</label>
-        <input class="form-input" type="text" placeholder="Your name" id="f-name">
-      </div>
-      <div class="form-group">
-        <label class="form-label">EMAIL</label>
-        <input class="form-input" type="email" placeholder="your@email.com" id="f-email">
-      </div>
-      <div class="form-group">
-        <label class="form-label">SUBJECT</label>
-        <input class="form-input" type="text" placeholder="Internship / Collaboration / Other" id="f-sub">
-      </div>
-      <div class="form-group">
-        <label class="form-label">MESSAGE</label>
-        <textarea class="form-textarea" placeholder="Your message..." id="f-msg"></textarea>
-      </div>
-      <button class="btn-primary" onclick="sendMsg()" style="width:100%;justify-content:center;display:flex">Send Message →</button>
-      <div id="form-feedback" style="margin-top:12px;font-family:var(--mono);font-size:0.78rem;color:var(--green);display:none">✓ Message sent! I'll get back to you soon.</div>
-    </div>
-
-    <div class="contact-info glass">
-      <h3 style="font-family:var(--mono);font-size:1rem;color:var(--text);margin-bottom:24px;">// CONNECT WITH ME</h3>
-      <div class="social-links">
-        <a href="https://github.com/GOWTHAM9968" target="_blank" class="social-link">
-          <div class="social-icon gh">🐙</div>
-          <div class="social-text">
-            <strong>GitHub</strong>
-            <span>github.com/GOWTHAM9968</span>
-          </div>
-        </a>
-        <a href="https://www.linkedin.com/in/mr-gowtham-573628372/" target="_blank" class="social-link">
-          <div class="social-icon li">💼</div>
-          <div class="social-text">
-            <strong>LinkedIn</strong>
-            <span>mr-gowtham-573628372</span>
-          </div>
-        </a>
-      </div>
-
-      <div style="margin-top:32px">
-        <div class="terminal">
-          <div class="terminal-header">
-            <div class="t-dot r"></div><div class="t-dot y"></div><div class="t-dot g"></div>
-            <div class="terminal-title">availability.sh</div>
-          </div>
-          <div class="terminal-body">
-            <div class="t-line"><span class="t-prompt">$</span><span class="t-cmd">check --status</span></div>
-            <div class="t-out t-ok">✓ Open to Internships</div>
-            <div class="t-out t-ok">✓ Open to Collaborations</div>
-            <div class="t-out t-ok">✓ Open to Freelance Projects</div>
-            <div class="t-out t-info">→ Response within 24 hours</div>
-          </div>
-        </div>
-      </div>
-
-      <div style="margin-top:24px;padding:20px;border:1px solid var(--glass-border);border-radius:8px;background:var(--glass)">
-        <div style="font-family:var(--mono);font-size:0.72rem;color:var(--green);letter-spacing:2px;margin-bottom:10px">LOOKING FOR</div>
-        <div style="font-size:0.85rem;color:var(--text-dim);line-height:1.7">
-          Cybersecurity internships, ethical hacking roles, security research opportunities, and Python security tool development collaborations.
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
+<section id="contact" class="section-bg"><div class="section-tag">contact</div><h2 class="section-title">Get In <span class="accent">Touch</span></h2><div class="glass" style="padding:28px"><p class="project-desc">For internship opportunities, project discussions or a copy of my resume, contact me on LinkedIn.</p><div class="hero-btns"><a class="btn-primary" href="https://www.linkedin.com/in/mr-gowtham-573628372/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="btn-outline" href="https://github.com/GOWTHAM9968" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></section>
 
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">VG_SEC</div>
   <div class="footer-text">
-    <a href="https://github.com/GOWTHAM9968" target="_blank">GitHub</a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/mr-gowtham-573628372/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/GOWTHAM9968" target="_blank" rel="noopener noreferrer">GitHub</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/mr-gowtham-573628372/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     <br><br>
     © 2026 Vaddi Gowtham · Cybersecurity Portfolio · All Rights Reserved<br>
     <span style="color:var(--text-muted);font-size:0.68rem">Built with ❤️ and Python mindset</span>
@@ -1936,48 +1652,15 @@
 
 <!-- SCRIPTS -->
 <script>
-// ─── MATRIX ───
-(function() {
-  const canvas = document.getElementById('matrix-canvas');
-  const ctx = canvas.getContext('2d');
-  let W, H, cols, drops;
-
-  function init() {
-    W = canvas.width = window.innerWidth;
-    H = canvas.height = window.innerHeight;
-    const fontSize = 14;
-    cols = Math.floor(W / fontSize);
-    drops = Array(cols).fill(1);
-  }
-
-  const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789@#$%^&*()_+-=[]{}|;:,.<>?/\\~`';
-
-  function draw() {
-    ctx.fillStyle = 'rgba(3,10,15,0.05)';
-    ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = '#00ff88';
-    ctx.font = '14px JetBrains Mono, monospace';
-    for (let i = 0; i < drops.length; i++) {
-      const char = chars[Math.floor(Math.random() * chars.length)];
-      ctx.fillText(char, i * 14, drops[i] * 14);
-      if (drops[i] * 14 > H && Math.random() > 0.975) drops[i] = 0;
-      drops[i]++;
-    }
-  }
-
-  init();
-  window.addEventListener('resize', init);
-  setInterval(draw, 50);
-})();
-
 // ─── TYPING ANIMATION ───
 (function() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { document.getElementById('typing-text').textContent='Cybersecurity Student'; return; }
   const phrases = [
     'Cybersecurity Student',
     'Defense Hacker Intern',
     'Python Security Developer',
-    'Ethical Hacker',
-    'Penetration Tester',
+    'Ethical Hacking Learner',
+    'Aspiring SOC Analyst',
     'Cyber Security Intern'
   ];
   let pi = 0, ci = 0, deleting = false;
@@ -2037,21 +1720,7 @@ window.addEventListener('scroll', () => {
 });
 
 // ─── CONTACT FORM ───
-function sendMsg() {
-  const name = document.getElementById('f-name').value;
-  const email = document.getElementById('f-email').value;
-  const msg = document.getElementById('f-msg').value;
-  if (!name || !email || !msg) {
-    alert('Please fill in all required fields.');
-    return;
-  }
-  document.getElementById('form-feedback').style.display = 'block';
-  document.getElementById('f-name').value = '';
-  document.getElementById('f-email').value = '';
-  document.getElementById('f-sub').value = '';
-  document.getElementById('f-msg').value = '';
-  setTimeout(() => { document.getElementById('form-feedback').style.display = 'none'; }, 4000);
-}
+
 
 // ─── SMOOTH ACTIVE NAV ───
 (function() {
